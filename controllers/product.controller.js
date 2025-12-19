@@ -30,4 +30,6 @@ const home = (req,res)=>{
     res.render("product");
 }
 
+
+
 module.exports = {create, data, update, remove, home};
